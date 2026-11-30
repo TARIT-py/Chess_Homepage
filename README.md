@@ -13,14 +13,14 @@ The homepage and its images work locally. Following links to Chess.com and socia
 ## How it works
 
 - **HTML** uses a header, navigation, main sections, chessboard figure, and footer to structure the page.
-- **CSS** uses Flexbox for rows, CSS Grid for the board and feature cards, and media queries for the mobile layout.
-- **JavaScript** opens the mobile menu, shows a message when you click Play Now, Log In, or Sign Up, and flips the board between White’s and Black’s perspectives.
+- **CSS** uses Flexbox for rows, CSS Grid for the hero and feature cards, and media queries for the mobile layout.
+- **JavaScript** toggles the mobile menu, asks for confirmation before opening play or account pages, and switches between two board images when you click Flip Board.
 - **Chessboard** shows the King’s Pawn Opening after White moves from e2 to e4. The two highlighted squares show where the pawn started and where it landed.
-- **Accounts and matches** open on Chess.com through the links in the confirmation dialogs.
+- **Accounts and matches** open on Chess.com when you choose OK in the browser’s confirmation message.
 
 ## Project files
 
 - [index.html](index.html) contains the HTML, CSS, and JavaScript together.
-- [images](images/) contains the local logo, chess pieces, feature illustrations, and social icons.
+- [images](images/) contains the local logo, two chessboard views, feature illustrations, and social icons.
 - [Desktop screenshot](screenshots/desktop.png) shows the complete homepage at 1440 pixels wide.
 - [Mobile screenshot](screenshots/mobile.png) shows the complete homepage at 390 pixels wide.
