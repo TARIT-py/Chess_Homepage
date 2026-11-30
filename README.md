@@ -20,7 +20,9 @@ The homepage and its images work locally. Following links to Chess.com and socia
 
 ## Project files
 
-- [index.html](index.html) contains the HTML, CSS, and JavaScript together.
-- [images](images/) contains the local logo, two chessboard views, feature illustrations, and social icons.
+- [index.html](index.html) contains the page structure and content.
+- [css/style.css](css/style.css) contains the styling and responsive layout.
+- [js/script.js](js/script.js) contains the menu, button confirmations, and board flip.
+- [images/chess-assets](images/chess-assets/) contains the local logo, two chessboard views, feature illustrations, and social icons.
 - [Desktop screenshot](screenshots/desktop.png) shows the complete homepage at 1440 pixels wide.
 - [Mobile screenshot](screenshots/mobile.png) shows the complete homepage at 390 pixels wide.
