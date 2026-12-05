@@ -3,6 +3,7 @@
 }
 
 body {
+    min-width: 920px;
     margin: 0;
     background: #f6f4ec;
     color: #1d2c23;
@@ -94,10 +95,6 @@ a:focus-visible, button:focus-visible {
 
 .button-outline:hover {
     background: #334a3b;
-}
-
-#menu-button {
-    display: none;
 }
 
 /* Hero and board preview */
@@ -253,58 +250,4 @@ h2 {
     margin-top: 14px;
     color: #d3ded4;
     font-size: 14px;
-}
-
-/* Stack the page on narrow screens. */
-@media (max-width: 900px) {
-    .feature-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-}
-
-@media (max-width: 760px) {
-    .header-row {
-        justify-content: space-between;
-        flex-wrap: wrap;
-    }
-
-    #menu-button {
-        display: inline-block;
-    }
-
-    .site-nav {
-        display: none;
-        flex-basis: 100%;
-        align-items: flex-start;
-        flex-direction: column;
-    }
-
-    .site-nav.open {
-        display: flex;
-    }
-
-    .nav-links {
-        align-items: flex-start;
-        flex-direction: column;
-        gap: 10px;
-    }
-
-    .hero, .features {
-        padding: 34px 0;
-    }
-
-    .hero-layout {
-        grid-template-columns: 1fr;
-        gap: 24px;
-    }
-
-    .board-preview {
-        justify-self: start;
-    }
-}
-
-@media (max-width: 450px) {
-    .feature-grid {
-        grid-template-columns: 1fr;
-    }
 }
